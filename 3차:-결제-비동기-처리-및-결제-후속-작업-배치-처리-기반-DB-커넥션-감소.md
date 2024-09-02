@@ -201,3 +201,10 @@ public class ErrorHandler {
 4. 결제 정보 미리보기 페이지 조회
 5. 티켓 결제
 ## 결과 분석
+### 3000명
+
+<img src="https://github.com/user-attachments/assets/9234d8dd-42f7-466c-b2b6-d3bfa69d5490" alt="3000 Users Comparison" width="600" height="auto">
+
+
+### 5000명
+<img src="https://github.com/user-attachments/assets/0777c0ad-7985-42ef-b00f-5de50bce8584" alt="5000 Users Comparison" width="600" height="auto">
