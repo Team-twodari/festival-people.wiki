@@ -1,1 +1,2 @@
-![축제의 민족](https://github.com/user-attachments/assets/656a1cdf-9a06-4d36-aca9-48dec305e764)
+
+![축제의 민족](https://github.com/user-attachments/assets/54b31602-d6b7-40c4-b00b-8058d0f07866)
