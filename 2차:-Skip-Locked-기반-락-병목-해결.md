@@ -42,7 +42,7 @@
 
 따라서, 추가적인 인프라 도입 없이 서버의 DB 또한 MySQL이였기에 MySQL SKIP LOCKED을 해결 방안으로 채택
 
-# 📚 Skip Lock 개요
+# 📚 Skip Locked 개요
 
 ## MySQL SKIP LOCKED의 원리
 
