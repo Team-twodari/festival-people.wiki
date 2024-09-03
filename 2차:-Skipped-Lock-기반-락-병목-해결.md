@@ -77,7 +77,7 @@
     - ticket_stock_member_id엔 티켓 재고를 점유한 member_id가 들어감
 - 따라서 아래의 그림과 같이 티켓 재고를 얻는 행위에서 다른 유저가 점유한 레코드의 잠금 해제를 기다리지 않고 잠금이 걸리지 않은 1개의 행을 빠르게 얻어 옴
 
-<img src="https://github.com/user-attachments/assets/19149e8f-4791-405f-9f35-5b45bed481de" alt="New Locking Mechanism" width="600" height="auto">
+<img src="https://github.com/user-attachments/assets/3fbd80fa-ed5a-4e87-a445-e31c540826c1" alt="New Locking Mechanism" width="600" height="auto">
 
 
 - 결과적으로 잠금에 대한 경합이 일어나지 않기 때문에 쓰레드와 커넥션에 대한 병목이 감소할 것으로 보였음
